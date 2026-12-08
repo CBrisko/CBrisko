@@ -17,4 +17,4 @@ Here are some ideas to get you started:
 
 📝 I am currently working on multiple personal projects, some of which include Openclaw Integration, Magic Mirror deployment, and Arduino RGB light integration with HomeKit via Home Assistant.
 
-#️⃣ I know languages such as Arduino, C#, and Python. I am currently learning: SQL and Swift
+#️⃣ I know languages such as Javascript, HTML, CSS, C#, and Python. I am currently learning: SQL and Swift
